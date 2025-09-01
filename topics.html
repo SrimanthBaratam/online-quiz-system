@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Choose Topic</title>
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="home.html" class="navbar-logo">Quiz App</a>
+            <ul class="navbar-menu">
+                <li class="navbar-item"><a href="login.html" class="navbar-link">Login</a></li>
+                <li class="navbar-item"><a href="home.html" class="navbar-link">Home</a></li>
+                <li class="navbar-item"><a href="topics.html" class="navbar-link active">Start Quiz</a></li>
+                <li class="navbar-item"><a href="highscore.html" class="navbar-link">Results</a></li>
+                <li class="navbar-item"><a href="about.html" class="navbar-link about-btn"><i class="fas fa-info-circle"></i> About Us</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="topics-container">
+            <h1>Choose Topic for Quiz</h1>
+            <div class="topic-list">
+                <a href="game.html?topic=c" class="btn topic-btn">C</a>
+                <a href="game.html?topic=cpp" class="btn topic-btn">C++</a>
+                <a href="game.html?topic=java" class="btn topic-btn">JAVA</a>
+                <a href="game.html?topic=python" class="btn topic-btn">PYTHON</a>
+            </div>
+            <a href="home.html" class="btn">Back</a>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,53 @@
+.container {
+    padding: 2rem;
+}
+
+#register {
+    width: 100%;
+    max-width: 30rem;
+    margin: 0 auto;
+    padding: 2rem;
+    box-shadow: 0 0.4rem 1.4rem 0 rgba(86, 185, 235, 0.5);
+    border-radius: 1rem;
+    background: white;
+}
+
+#register h1 {
+    color: #56a5eb;
+    margin-bottom: 2rem;
+}
+
+#registerForm {
+    width: 100%;
+}
+
+input {
+    width: 100%;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-sizing: border-box;
+    border: 2px solid #56a5eb;
+    border-radius: 0.3rem;
+    font-size: 1.2rem;
+    outline: none;
+}
+
+input:focus {
+    border-color: #28a3eb;
+    box-shadow: 0 0 0.4rem rgba(86, 185, 235, 0.5);
+}
+
+.login-link {
+    margin-top: 1rem;
+    font-size: 1.1rem;
+}
+
+.login-link a {
+    color: #56a5eb;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    color: #28a3eb;
+    text-decoration: underline;
+}

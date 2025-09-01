@@ -1,0 +1,235 @@
+.main-content {
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 80px;
+}
+
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4rem;
+    padding: 4rem;
+    background: linear-gradient(135deg, #56a5eb 0%, #3498db 100%);
+    border-radius: 20px;
+    color: white;
+    margin-bottom: 4rem;
+}
+
+.hero-content {
+    flex: 1;
+}
+
+.hero-content h1 {
+    font-size: 3.6rem;
+    margin-bottom: 1.5rem;
+    line-height: 1.2;
+}
+
+.hero-subtitle {
+    font-size: 1.8rem;
+    margin-bottom: 3rem;
+    opacity: 0.9;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-icon {
+    font-size: 12rem;
+    opacity: 0.9;
+}
+
+.hero-cta {
+    margin-top: 2rem;
+}
+
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    background-color: white;
+    color: #56a5eb;
+    padding: 1.2rem 2.4rem;
+    border-radius: 50px;
+    font-size: 1.6rem;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.features-section,
+.topics-preview {
+    padding: 4rem 0;
+}
+
+.features-section h2,
+.topics-preview h2 {
+    text-align: center;
+    font-size: 2.8rem;
+    color: #2c3e50;
+    margin-bottom: 3rem;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+}
+
+.feature-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px);
+}
+
+.feature-icon {
+    width: 60px;
+    height: 60px;
+    background: #56a5eb;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.feature-icon i {
+    font-size: 2.4rem;
+    color: white;
+}
+
+.feature-content h3 {
+    font-size: 1.8rem;
+    color: #2c3e50;
+    margin-bottom: 1rem;
+}
+
+.feature-content p {
+    font-size: 1.4rem;
+    color: #666;
+    line-height: 1.6;
+}
+
+.topics-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+}
+
+.topic-card {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.topic-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(86, 165, 235, 0.2);
+}
+
+.topic-header {
+    background: linear-gradient(135deg, #56a5eb 0%, #3498db 100%);
+    padding: 2rem;
+    color: white;
+    text-align: center;
+}
+
+.topic-header i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.topic-header h3 {
+    font-size: 1.8rem;
+    margin: 0;
+}
+
+.topic-questions {
+    padding: 2rem;
+}
+
+.topic-questions ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 2rem 0;
+}
+
+.topic-questions li {
+    font-size: 1.4rem;
+    color: #666;
+    padding: 1rem;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+.topic-questions li:last-child {
+    border-bottom: none;
+}
+
+.topic-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #56a5eb;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.4rem;
+    transition: color 0.3s ease;
+}
+
+.topic-link:hover {
+    color: #3498db;
+}
+
+.topic-link i {
+    transition: transform 0.3s ease;
+}
+
+.topic-link:hover i {
+    transform: translateX(5px);
+}
+
+@media (max-width: 768px) {
+    .hero-section {
+        flex-direction: column;
+        text-align: center;
+        padding: 3rem 2rem;
+    }
+
+    .hero-icon {
+        font-size: 8rem;
+        margin-top: 2rem;
+    }
+
+    .features-grid,
+    .topics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-icon {
+        margin: 0 auto 1.5rem;
+    }
+
+    .feature-content {
+        text-align: center;
+    }
+}

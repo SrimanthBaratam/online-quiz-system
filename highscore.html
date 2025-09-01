@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Leaderboard - Quiz System</title>
+    <link rel="stylesheet" href="app.css">
+    <link rel="stylesheet" href="highscores.css">
+    <link rel="stylesheet" href="navbar.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="home.html" class="navbar-logo">Quiz App</a>
+            <ul class="navbar-menu">
+                <li class="navbar-item"><a href="login.html" class="navbar-link">Login</a></li>
+                <li class="navbar-item"><a href="home.html" class="navbar-link">Home</a></li>
+                <li class="navbar-item"><a href="highscore.html" class="navbar-link active">Results</a></li>
+                <li class="navbar-item"><a href="about.html" class="navbar-link about-btn"><i class="fas fa-info-circle"></i> About Us</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="container">
+        <div class="leaderboard-container">
+            <h1><i class="fas fa-crown"></i> Leaderboard</h1>
+            
+            <div class="topic-selector">
+                <label for="topicSelect">Select Topic:</label>
+                <select id="topicSelect" class="topic-select"></select>
+            </div>
+
+            <div class="leaderboard-table">
+                <div class="table-header">
+                    <div class="rank">Rank</div>
+                    <div class="player">Player</div>
+                    <div class="score">Score</div>
+                    <div class="percentage">%</div>
+                    <div class="date">Date</div>
+                </div>
+                <div id="highScoresList" class="table-body"></div>
+            </div>
+
+            <div class="no-scores" id="noScores" style="display: none;">
+                <i class="fas fa-trophy"></i>
+                <p>No scores yet! Be the first to set a high score!</p>
+            </div>
+
+            <div class="action-buttons">
+                <a class="btn" href="topics.html">
+                    <i class="fas fa-play"></i> Play Quiz
+                </a>
+                <a class="btn" href="home.html">
+                    <i class="fas fa-home"></i> Home
+                </a>
+            </div>
+        </div>
+    </div>
+    <script src="highscores.js"></script>
+</body>
+</html>

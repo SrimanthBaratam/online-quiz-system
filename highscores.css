@@ -1,0 +1,168 @@
+.leaderboard-container {
+    background: white;
+    padding: 3rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 0.5rem 2rem rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 80rem;
+}
+
+.leaderboard-container h1 {
+    color: #2c3e50;
+    margin-bottom: 3rem;
+    font-size: 3.6rem;
+}
+
+.leaderboard-container h1 i {
+    color: #f1c40f;
+    margin-right: 1rem;
+}
+
+.topic-selector {
+    margin-bottom: 3rem;
+    text-align: left;
+}
+
+.topic-selector label {
+    font-size: 1.6rem;
+    color: #2c3e50;
+    margin-right: 1rem;
+}
+
+.topic-select {
+    padding: 1rem;
+    font-size: 1.6rem;
+    border: 0.2rem solid #e1e1e1;
+    border-radius: 0.8rem;
+    background-color: white;
+    color: #2c3e50;
+    cursor: pointer;
+    min-width: 15rem;
+}
+
+.topic-select:focus {
+    border-color: #3498db;
+    outline: none;
+}
+
+.leaderboard-table {
+    width: 100%;
+    border-radius: 1rem;
+    overflow: hidden;
+    box-shadow: 0 0.2rem 1rem rgba(0, 0, 0, 0.05);
+}
+
+.table-header {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr;
+    background-color: #2c3e50;
+    color: white;
+    padding: 1.5rem;
+    font-size: 1.6rem;
+    font-weight: bold;
+    text-align: left;
+}
+
+.score-row {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr;
+    padding: 1.5rem;
+    font-size: 1.6rem;
+    border-bottom: 0.1rem solid #ecf0f1;
+    align-items: center;
+}
+
+.score-row:hover {
+    background-color: #f8f9fa;
+}
+
+.score-row:last-child {
+    border-bottom: none;
+}
+
+.rank {
+    font-weight: bold;
+}
+
+.top-rank {
+    font-size: 2rem;
+}
+
+.player {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.player i {
+    color: #7f8c8d;
+}
+
+.score-excellent {
+    color: #27ae60;
+}
+
+.score-good {
+    color: #2980b9;
+}
+
+.score-average {
+    color: #f39c12;
+}
+
+.score-needs-improvement {
+    color: #c0392b;
+}
+
+.date {
+    color: #7f8c8d;
+    font-size: 1.4rem;
+}
+
+.no-scores {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 4rem;
+    color: #7f8c8d;
+    display: none;
+}
+
+.no-scores i {
+    font-size: 5rem;
+    margin-bottom: 2rem;
+    color: #bdc3c7;
+}
+
+.no-scores p {
+    font-size: 1.8rem;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-top: 3rem;
+}
+
+@media (max-width: 768px) {
+    .leaderboard-container {
+        padding: 2rem;
+    }
+
+    .table-header, .score-row {
+        grid-template-columns: 0.5fr 2fr 1fr 1fr;
+    }
+
+    .date {
+        display: none;
+    }
+
+    .action-buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+}
